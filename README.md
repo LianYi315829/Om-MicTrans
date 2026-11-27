@@ -43,10 +43,6 @@ Om MicTrans 在手机本地把你的声音实时转换成另一个音色，并�
 
 宣传图由 [NimoteShot](https://github.com/mobiledevloperlab/nimoteshot) 基于实机截图（`docs/screenshots/01–06.png`）生成。
 
-## 下载
-
-前往 [GitHub Releases](https://github.com/Taocrypt/OmMicTrans/releases/latest) 下载 `Om MicTrans-<版本>-android-arm64-v8a.apk`。已安装的用户可以在 App 内「设置 → 其他 → 关于 Om MicTrans → 检查更新」直接升级。
-
 ## 快速开始
 
 1. **安装 Om MicTrans**，首次打开阅读并同意使用说明，允许麦克风权限。
@@ -100,14 +96,6 @@ Om MicTrans **不附带任何音色模型**。在「设置 → 模型仓库」�
 ```
 
 需要 JDK 17、Android SDK（compileSdk 37）。发版签名通过 `-PsigningProps=signing.properties`（storeFile / storePassword / keyAlias / keyPassword）传入，签名文件不要放进仓库。
-
-推送 `v<版本号>` 标签后，GitHub Actions 会自动构建并发布 Release，说明取自 [CHANGELOG.md](CHANGELOG.md)。App 内置的使用教程在构建时由 `docs/manual.md` 复制生成，只需维护这一份文件。
-
-## 赞赏与交流
-
-- **赞赏**：Om MicTrans 完全免费、开源。喜欢的话可以在 [爱发电](https://afdian.com/a/taocrypt) 支持一下，赞助者会出现在 App 的赞赏墙上，赞助期内 App 不显示推广。
-- **QQ 交流群**：780988679
-- **问题反馈**：[GitHub Issues](https://github.com/Taocrypt/OmMicTrans/issues)，或 App 内「关于 Om MicTrans → 交流反馈 → 反馈问题」（可附带日志）
 
 ## 致谢
 
