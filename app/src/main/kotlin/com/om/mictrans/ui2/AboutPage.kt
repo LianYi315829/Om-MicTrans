@@ -70,9 +70,9 @@ import java.net.URL
 
 /** 关于页的所有外链集中在这里，改地址只动这一处。 */
 object AboutLinks {
-    const val HOME = "https://github.com/Taocrypt/OmMicTrans"
-    const val RELEASES = "https://github.com/Taocrypt/OmMicTrans/releases"
-    const val ISSUES = "https://github.com/Taocrypt/OmMicTrans/issues"
+    const val HOME = "https://github.com/LianYi315829/Om-MicTrans"
+    const val RELEASES = "https://github.com/LianYi315829/Om-MicTrans/releases"
+    const val ISSUES = "https://github.com/LianYi315829/Om-MicTrans/issues"
     /** 官网（暂定主仓库 GitHub Pages，尚未建站） */
     const val SITE = "https://micmask.taocrypt.com/"
     val RELEASE_TAG get() = "$RELEASES/tag/v${BuildConfig.VERSION_NAME}"
