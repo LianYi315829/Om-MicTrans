@@ -99,7 +99,7 @@ Om MicTrans **不附带任何音色模型**。在「设置 → 模型仓库」�
 
 ## 致谢
 
-- [MicMask](https://github.com/Taocrypt/MicMask)：本项目直接基于其源码进行二次开发与功能扩展
+- [Om MicTrans](https://github.com/Taocrypt/OmMicTrans)：本项目直接基于其源码进行二次开发与功能扩展
 - [atri-vc](https://github.com/spider996/atri-vc)：Om MicTrans 的起点，实时 RVC 安卓实现
 - [RVC-Android](https://github.com/ouor/RVC-Android)：安卓端 RVC 推理方案参考
 - [mobile-rvc](https://github.com/nasuiyile/mobile-rvc)：手机端实时变声参考；原生 NEON fp16 声码器内核移植自该项目，响度跟随、共振峰偏移、相位锁定三项参数也参考了它的实现（MIT，声明见 NOTICE.md）
