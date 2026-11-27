@@ -68,7 +68,7 @@ class MainActivity : ComponentActivity() {
 
     private val WEIURL = "https://wy.llua.cn"
     private val WEIAID = "你的id"
-    private val WEIKEY = "你的软件key"
+    private val WEIKEY = "软件key"
     private val RC4KEY = "你的rc4key"
     private val DLCODE = "200"
     private val EDITION = "1.0.0"
