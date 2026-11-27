@@ -4,7 +4,6 @@
 
 > **说明**：本项目为基于上游开源项目 [MicMask](https://github.com/Taocrypt/MicMask)（GPL-3.0）的二次开发版本。保留上游项目的全部核心变声能力，并新增了卡密授权验证及相关 UI 定制功能。
 
-![Om MicTrans](docs/screenshots/banner.png)
 
 Om MicTrans 在手机本地把你的声音实时转换成另一个音色，并直接送进 QQ、微信、游戏等应用的麦克风。对方听到的，就是变声后的声音。
 
@@ -33,15 +32,6 @@ Om MicTrans 在手机本地把你的声音实时转换成另一个音色，并�
 - **普通模式**：没有 Shizuku 时回退为扬声器外放的录播变声
 - **应用内更新**：从 GitHub Releases 更新，国内可自动选择下载镜像
 - **使用教程**：App 内「设置 → 其他 → 使用教程」，联网自动获取最新版
-
-## 截图
-
-<p align="center">
-<img src="docs/screenshots/store/01.png" width="30%"> <img src="docs/screenshots/store/02.png" width="30%"> <img src="docs/screenshots/store/03.png" width="30%">
-<img src="docs/screenshots/store/04.png" width="30%"> <img src="docs/screenshots/store/05.png" width="30%"> <img src="docs/screenshots/store/06.png" width="30%">
-</p>
-
-宣传图由 [NimoteShot](https://github.com/mobiledevloperlab/nimoteshot) 基于实机截图（`docs/screenshots/01–06.png`）生成。
 
 ## 快速开始
 
@@ -99,7 +89,7 @@ Om MicTrans **不附带任何音色模型**。在「设置 → 模型仓库」�
 
 ## 致谢
 
-- [Om MicTrans](https://github.com/Taocrypt/OmMicTrans)：本项目直接基于其源码进行二次开发与功能扩展
+- [MicMask](https://github.com/Taocrypt/MicMask)：本项目直接基于其源码进行二次开发与功能扩展
 - [atri-vc](https://github.com/spider996/atri-vc)：Om MicTrans 的起点，实时 RVC 安卓实现
 - [RVC-Android](https://github.com/ouor/RVC-Android)：安卓端 RVC 推理方案参考
 - [mobile-rvc](https://github.com/nasuiyile/mobile-rvc)：手机端实时变声参考；原生 NEON fp16 声码器内核移植自该项目，响度跟随、共振峰偏移、相位锁定三项参数也参考了它的实现（MIT，声明见 NOTICE.md）
@@ -108,8 +98,6 @@ Om MicTrans **不附带任何音色模型**。在「设置 → 模型仓库」�
 - [ONNX Runtime](https://github.com/microsoft/onnxruntime)：端侧推理引擎
 - [Shizuku](https://github.com/RikkaApps/Shizuku)：免 Root 获取 shell 权限
 - [Miuix](https://github.com/compose-miuix-ui/miuix)：界面组件库
-
-上游与第三方声明见 [NOTICE.md](NOTICE.md)。
 
 ## 免责声明
 
